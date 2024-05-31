@@ -25,3 +25,8 @@ develop branch에서 배포 가능한 수준까지 개발이 된다면 release b
 ## release branches
 
 배포를 준비하는 브랜치로 develop 브랜치에서 개발이 완료되면 이 브랜치로 옮겨, 배포를 위한 준비를 합니다. 만약 추가 개발이 필요하다면 이 브랜치에서 다시 develop 브랜치로 옮겨 개발 후 다시 release branch로 옮깁니다.
+
+
+# ref
+
+https://jhkim31.notion.site/git-flow-5d8530a458ba42189f791ea901974fcc?pvs=74
