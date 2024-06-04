@@ -1,4 +1,10 @@
 <details>
+<summary><h2>개발</h2></summary>
+
+### [Sprgin Security Username대신 Email 인증](https://github.com/f-lab-edu/jshop/wiki/Sprgin-Security-Username대신-Email-인증)
+
+</details>
+<details>
 <summary><h2>설계</h2></summary>
 
 ### [요구사항 명세](https://github.com/f-lab-edu/jshop/wiki/요구사항-명세)
@@ -15,3 +21,6 @@
 ### [git-flow 정책](https://github.com/f-lab-edu/jshop/wiki/git-flow-정책)
 
 </details>
+
+
+
