@@ -5,6 +5,12 @@
 ### [builder 패턴](https://github.com/f-lab-edu/jshop/wiki/builder-패턴)
 </details>
 <details>
+<summary><h2>테스트</h2></summary>
+
+### [단위테스트](https://github.com/f-lab-edu/jshop/wiki/단위테스트)
+
+</details>
+<details>
 <summary><h2>설계</h2></summary>
 
 ### [요구사항 명세](https://github.com/f-lab-edu/jshop/wiki/요구사항-명세)
