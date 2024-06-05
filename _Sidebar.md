@@ -2,7 +2,7 @@
 <summary><h2>개발</h2></summary>
 
 ### [Sprgin Security Username대신 Email 인증](https://github.com/f-lab-edu/jshop/wiki/Sprgin-Security-Username대신-Email-인증)
-
+### [builder 패턴](https://github.com/f-lab-edu/jshop/wiki/builder-패턴)
 </details>
 <details>
 <summary><h2>설계</h2></summary>
