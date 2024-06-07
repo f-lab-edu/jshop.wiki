@@ -3,6 +3,7 @@
 
 ### [Sprgin Security Username대신 Email 인증](https://github.com/f-lab-edu/jshop/wiki/Sprgin-Security-Username대신-Email-인증)
 ### [builder 패턴](https://github.com/f-lab-edu/jshop/wiki/builder-패턴)
+### [[젠킨스 구축] 1. 젠킨스 설치](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-1.-젠킨스-설치)
 </details>
 <details>
 <summary><h2>테스트</h2></summary>
