@@ -34,7 +34,7 @@
 ### [[젠킨스 구축] 4. 젠킨스 파이프라인 작성법](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-4.-젠킨스-파일-작성법)
 ### [[젠킨스 구축] 5. 자동 테스트 파이프라인](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-5.-자동-테스트-파이프라인-구축)
 ### [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
-### [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
+### [[젠킨스 구축] 7. 자동 배포, 롤백](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-7.-자동-배포,-롤백)
 
 </details>
 <details>
