@@ -3,12 +3,6 @@
 
 ### [Sprgin Security Username대신 Email 인증](https://github.com/f-lab-edu/jshop/wiki/Sprgin-Security-Username대신-Email-인증)
 ### [builder 패턴](https://github.com/f-lab-edu/jshop/wiki/builder-패턴)
-### [[젠킨스 구축] 1. 젠킨스 설치](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-1.-젠킨스-설치)
-### [[젠킨스 구축] 2. github 연동](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-2.-github-연동)
-### [[젠킨스 구축] 3. 자동화 구축](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-3.-자동화-구축)
-### [[젠킨스 구축] 4. 젠킨스 파이프라인 작성법](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-4.-젠킨스-파일-작성법)
-### [[젠킨스 구축] 5. 자동 테스트 파이프라인](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-5.-자동-테스트-파이프라인-구축)
-### [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
 
 </details>
 <details>
@@ -29,6 +23,18 @@
 ### [ER 다이어그램](https://github.com/f-lab-edu/jshop/wiki/ER-다이어그램)
 ### [UI 다이어그램](https://github.com/f-lab-edu/jshop/wiki/UI-다이어그램)
 ### [아키텍쳐](https://github.com/f-lab-edu/jshop/wiki/아키텍쳐-설계)
+
+</details>
+<details>
+<summary><h2>젠킨스</h2></summary>
+
+### [[젠킨스 구축] 1. 젠킨스 설치](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-1.-젠킨스-설치)
+### [[젠킨스 구축] 2. github 연동](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-2.-github-연동)
+### [[젠킨스 구축] 3. 자동화 구축](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-3.-자동화-구축)
+### [[젠킨스 구축] 4. 젠킨스 파이프라인 작성법](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-4.-젠킨스-파일-작성법)
+### [[젠킨스 구축] 5. 자동 테스트 파이프라인](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-5.-자동-테스트-파이프라인-구축)
+### [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
+### [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
 
 </details>
 <details>
