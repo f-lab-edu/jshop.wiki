@@ -40,6 +40,7 @@
 <details>
 <summary><h2>트러블슈팅</h2></summary>
 
+### [docker swarm 워커노드 image pull 안됨](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-docker-swarm-워커노드-이미지-pull)
 
 </details>
 
