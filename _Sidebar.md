@@ -38,6 +38,12 @@
 
 </details>
 <details>
+<summary><h2>트러블슈팅</h2></summary>
+
+
+</details>
+
+<details>
 <summary><h2>문서</h2></summary>
 
 ### [git-flow 정책](https://github.com/f-lab-edu/jshop/wiki/git-flow-정책)
