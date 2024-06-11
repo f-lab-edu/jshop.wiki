@@ -8,11 +8,11 @@
 <details>
 <summary><h2>테스트</h2></summary>
 
-### [테스트 계획](https://github.com/f-lab-edu/jshop/wiki/테스트-계획)
-### [단위테스트 - Controller](https://github.com/f-lab-edu/jshop/wiki/단위테스트-%E2%80%90-Controller-계층)
-### [단위테스트 - Service](https://github.com/f-lab-edu/jshop/wiki/단위테스트-%E2%80%90-Service-계층)
-### [단위테스트 - Repository](https://github.com/f-lab-edu/jshop/wiki/단위테스트-%E2%80%90-Repository-계층)
-### [통합테스트 - Spring Security](https://github.com/f-lab-edu/jshop/wiki/통합테스트-%E2%80%90-Spring-Security)
+* [테스트 계획](https://github.com/f-lab-edu/jshop/wiki/테스트-계획)
+* [단위테스트 - Controller](https://github.com/f-lab-edu/jshop/wiki/단위테스트-%E2%80%90-Controller-계층)
+* [단위테스트 - Service](https://github.com/f-lab-edu/jshop/wiki/단위테스트-%E2%80%90-Service-계층)
+* [단위테스트 - Repository](https://github.com/f-lab-edu/jshop/wiki/단위테스트-%E2%80%90-Repository-계층)
+* [통합테스트 - Spring Security](https://github.com/f-lab-edu/jshop/wiki/통합테스트-%E2%80%90-Spring-Security)
 
 </details>
 <details>
