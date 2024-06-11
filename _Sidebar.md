@@ -42,6 +42,7 @@
 <summary><h2>트러블슈팅</h2></summary>
 
 ### [docker swarm 워커노드 image pull 안됨](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-docker-swarm-워커노드-이미지-pull)
+### [[트러블슈팅] 로컬에서 성공하는 테스트가 github‐actions 에선 실패](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-로컬에서-성공하는-테스트가-github%E2%80%90actions-에선-실패)
 
 </details>
 
