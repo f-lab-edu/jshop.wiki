@@ -11,7 +11,7 @@ jshop/domain/order/entity/Order.java:57: warning: @Builder will ignore the initi
 # 해결
 경고에 나온대로 `@Builder.Default` 로 기본 필드를 설정해주고 변경이 없을 필드이므로 `final` 로 안전하게 설정해줬다.
 
-```bash
+```java
 @OneToMany(mappedBy = "order", cascade = CascadeType.ALL)
 @Builder.Default
 private final List<OrderProductDetail> productDetails = new ArrayList<>();
