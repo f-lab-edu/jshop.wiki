@@ -36,7 +36,7 @@
 * [[젠킨스 구축] 5. 자동 테스트 파이프라인](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-5.-자동-테스트-파이프라인-구축)
 * [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
 * [[젠킨스 구축] 7. 자동 배포, 롤백](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-7.-자동-배포,-롤백)
-* [도메인 이전 aws -> ncloud]
+* [도메인 이전 aws -> ncloud](https://github.com/f-lab-edu/jshop/wiki/도메인-이전-aws-%E2%80%90--ncloud)
 
 </details>
 <details>
