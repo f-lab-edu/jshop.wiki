@@ -27,7 +27,7 @@
 
 </details>
 <details>
-<summary><h2>젠킨스</h2></summary>
+<summary><h2>인프라</h2></summary>
 
 * [[젠킨스 구축] 1. 젠킨스 설치](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-1.-젠킨스-설치)
 * [[젠킨스 구축] 2. github 연동](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-2.-github-연동)
@@ -36,6 +36,7 @@
 * [[젠킨스 구축] 5. 자동 테스트 파이프라인](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-5.-자동-테스트-파이프라인-구축)
 * [[젠킨스 구축] 6. 자동 build, push](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-6.-자동-빌드,-push)
 * [[젠킨스 구축] 7. 자동 배포, 롤백](https://github.com/f-lab-edu/jshop/wiki/%5B젠킨스-구축%5D-7.-자동-배포,-롤백)
+* [도메인 이전 aws -> ncloud]
 
 </details>
 <details>
