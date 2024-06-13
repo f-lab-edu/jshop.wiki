@@ -78,5 +78,7 @@ class UserControllerTest {
 또한 사용자의 요청과, 그에대한 응답을 테스트하기 위해 `MockMvc` 를 사용해 요청과 응답을 테스트한다. 
 
 
+## 2024.06.14 추가
+기본 MockMvc만 사용하기에는 시큐리티 기능을 사용할 수 없는 문제가 있었다. 
 
-
+이 문제 해결은 https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-@Controller-레이어-테스트-SecurityContext
