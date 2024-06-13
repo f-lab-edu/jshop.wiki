@@ -4,7 +4,7 @@
 `Controller` 에서, 현재 유저정보를 알기 위해 `SecurityContext` 를 사용하는데, 단위 테스트에서는 `SecurityContext`를 아무리 설정해보려 해도 설정이 되지 않는 문제였다.
 
 
-# 상세 설명
+# 현재 상황
 우선 문제가 일어난 상황을 알아야 하니, 현재 프로젝트의 상황부터 설명한다.
 
 프로젝트에서 Jwt 를 사용한 로그인 방식을 사용하고 있다. 
@@ -31,6 +31,7 @@ public void saveAddress(@RequestBody @Valid CreateAddressRequest createAddressRe
 그리고, 이 `Principal` 즉 `userDetails` 가 제대로 값이 들어있는지 확인해 값에 문제가 있다면 예외를 던지는 방식이다. 
 
 # 테스트 코드 작성 1. MockMvc `standaloneSetup` 빌드해 사용
+
 `@Controller` 계층의 단위테스트를 위해 `Mockito`를 사용해 `MockMvc` 를 빌드해 사용했다.
 
 ```java
@@ -59,42 +60,45 @@ public class AddressControllerTest {
             .setControllerAdvice(GlobalExceptionHandler.class)
             .build();
     }
-    ...
-```
 
-하지만 이렇게 빌드해 사용하니,`mockMvc.perform` 에서  아무리 `SecurityContext` 를 설정하더라도 적용되지 않았다.
+    @Test
+    public void 정상주소추가() throws Exception {
+        // given
+        ...
+        CustomUserDetails customUserDetails = new CustomUserDetails(user);
 
-필터와 동일한 방식으로 `SecurityContext` 를 설정하고, `perform` 에 이 시큐리티를 적용해 보았지만, 정작 컨트롤러에서는 `SecurityContext` 를 확인할 수 없었다.
-
-```java
-// AddressControllerTest.java
-CustomUserDetails customUserDetails = new CustomUserDetails(u);
-
-        UsernamePasswordAuthenticationToken authToken = new UsernamePasswordAuthenticationToken(customUserDetails, null, customUserDetails.getAuthorities());
+        UsernamePasswordAuthenticationToken authToken = new UsernamePasswordAuthenticationToken(customUserDetails, "password", customUserDetails.getAuthorities());
         SecurityContext context = SecurityContextHolder.createEmptyContext();
         context.setAuthentication(authToken);
+        ...
 
-
-ResultActions perform = mockMvc.perform(MockMvcRequestBuilders
+        // when
+        ResultActions perform = mockMvc.perform(MockMvcRequestBuilders
             .post("/api/address")
             .with(securityContext(context))
             .contentType(MediaType.APPLICATION_JSON)
             .content(requestBody.toString()));
+       ...
+    }
 ```
 
+하지만 설정으로 실행하니,`mockMvc.perform` 에서  아무리 `SecurityContext` 를 적용하려 해도 적용되지 않았다.
 
-![스크린샷 2024-06-13 16 06 43](https://github.com/f-lab-edu/jshop/assets/89512794/65236b67-b0e4-40d3-b2c6-30be40742caf)
+필터와 동일한 방식으로 `SecurityContext` 를 설정하고, `perform` 에 이 시큐리티를 적용해 보았지만, 정작 컨트롤러에서는 `SecurityContext` 를 확인할 수 없었다.
 
-`AddressController` 에서 다음 코드로 확인한 결과다.
+아래 사진은 `AddressController` 에서 다음 코드로 확인한 결과다.
 ```java
 // AddressController.java
 System.out.println(SecurityContextHolder.getContext());
 System.out.println(userDetails.getUser());
 ```
 
-그외에도 `@WithMockUser` , `SecurityMockMvcRequestPostProcessors.authentication`, `SecurityMockMvcRequestPostProcessors.user` 등을 사용해봐도 `SecurityContext` 는 전달되지 않았다.
+![스크린샷 2024-06-13 16 06 43](https://github.com/f-lab-edu/jshop/assets/89512794/65236b67-b0e4-40d3-b2c6-30be40742caf)
 
-그러고 곰곰히 생각해보니 `SecurityContext` 는 시큐리티의 기능인데, 현재 단위테스트에서는 시큐리티와 관련된 설정이 없기 때문에 이렇게 동작했다는것을 알게되었다.
+
+테스트 코드에서 `@WithMockUser` , `SecurityMockMvcRequestPostProcessors.authentication`, `SecurityMockMvcRequestPostProcessors.user` 등을 사용해봐도 `SecurityContext` 는 전달되지 않았다.
+
+> 곰곰히 생각해보니 `SecurityContext` 는 시큐리티의 기능인데, 현재 단위테스트에서는 시큐리티와 관련된 설정이 없기 때문에 이렇게 동작했다는것을 알게되었다.
 
 진짜 너무 컨트롤러에 대한 단위테스트여서, 필수적으로 필요했던 시큐리티를 사용하지 못한것이다.
 
@@ -117,26 +121,7 @@ public class AddressControllerTest2 {
 
 ```
 
-하지만 아래 예외와 함께 실행되지 않았다.
-
-```bash
-2024-06-13 16:29:27.663 [Test worker] [WARN] o.s.w.c.s.GenericWebApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jpaAuditingHandler': Cannot resolve reference to bean 'jpaMappingContext' while setting constructor argument 
-2024-06-13 16:29:27.667 [Test worker] [INFO] o.s.b.a.l.ConditionEvaluationReportLogger - 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled. 
-2024-06-13 16:29:27.682 [Test worker] [ERROR] o.s.b.SpringApplication - Application run failed 
-org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jpaAuditingHandler': Cannot resolve reference to bean 'jpaMappingContext' while setting constructor argument
-```
-
-예외를 보아하니, `jpaAuditingHandler` 를 생성하는데, 의존관계인 `jpaMappingContext` 가 없어서 발생하는 문제같았다. 
-
-컨트롤러 테스트이기 때문에 JPA는 필요 없어서 제발 해결되라는 기도와 함께 `MockBean` 으로 해당 객체를 등록하고 재실행 해봤다.
-
-`MockBean` 으로 등록하니 다행이도 문제없이 실행되었다.
-
-이제 가장 중요한 `SecurityContext` 가 잘 생성되는지 테스트를 해야했다.
-
-## SecurityContext 테스트
+## 시큐리티 설정 트러블슈팅
 Controller의 메서드에서 `SecurityContext` 가 잡히는지 로그를 찍어보려 했다.
 
 하지만
@@ -149,6 +134,7 @@ Controller의 메서드에서 `SecurityContext` 가 잡히는지 로그를 찍�
 
 이 문제를 해결하기 위해 `csrf` 필터가 disable된 `filterChain` 을 리턴하는 `TestSecurityConfig` 를 만들어 사용했다. (추후 알게된 사실이지만, mockMvc.perform에 `with(csrf())` 를 넣어주면 해결되긴 했다.)
 
+## 컨트롤러에서 SecurityContext 확인
 csrf 문제를 해결하고, 진짜 `SecurityContext` 를 살펴보기 위해 `1.` 에서 했던 방법과 동일하게 context를 전달해 주었다.
 
 ```java
