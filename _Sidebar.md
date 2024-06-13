@@ -48,7 +48,7 @@
 ### [docker swarm 워커노드 image pull 안됨](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-docker-swarm-워커노드-이미지-pull)
 ### [[트러블슈팅] 로컬에서 성공하는 테스트가 github‐actions 에선 실패](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-로컬에서-성공하는-테스트가-github%E2%80%90actions-에선-실패)
 ### [@OneToMany 연관관계에서 Builder](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-엔티티-연관관계에서-@Builder)
-
+### [[트러블슈팅] @Controller 레이어 테스트 SecurityContext](https://github.com/f-lab-edu/jshop/wiki/%5B트러블슈팅%5D-@Controller-레이어-테스트-SecurityContext)
 </details>
 
 <details>
