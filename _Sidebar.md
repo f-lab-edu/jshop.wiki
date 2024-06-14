@@ -55,7 +55,7 @@
 <summary><h2>git</h2></summary>
 
 ### [git-flow 정책](https://github.com/f-lab-edu/jshop/wiki/git-flow-정책)
-
+### [git rebase](https://github.com/f-lab-edu/jshop/wiki/%5Bgit%5D-rebase)
 </details>
 
 
