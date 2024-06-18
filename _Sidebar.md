@@ -3,6 +3,7 @@
 
 ### [Sprgin Security Username대신 Email 인증](https://github.com/f-lab-edu/jshop/wiki/Sprgin-Security-Username대신-Email-인증)
 ### [builder 패턴](https://github.com/f-lab-edu/jshop/wiki/builder-패턴)
+### [페이징쿼리 Offset, Cursor 방식](https://github.com/f-lab-edu/jshop/wiki/페이징-쿼리-Offset,-Cursor-방식)
 
 </details>
 <details>
